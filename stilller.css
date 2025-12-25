@@ -1,0 +1,90 @@
+body
+    {
+        background-color: #B4C6E7;
+    }
+.divana
+    {
+        width: 800px;
+        margin: 0 auto;
+    }
+.divsil
+    {
+        clear: both;
+    }
+.divust
+    {
+        width: 800px;
+        height: 150px;
+        margin-top: 15px;
+        border: 2px solid ;
+        background-color:yellow;
+        float: left;
+        display: flex;            
+        justify-content: center;            
+        align-items: center;
+        
+    }
+
+.divmenu
+    {
+        width: 185px;
+        float: left;
+        height: 40px;
+        margin-right: 15px;
+        display: flex;            
+        justify-content: center;            
+        align-items: center;
+        color: red;
+    }
+.divresim
+    {
+        width: 256px;
+        float: left;
+        height: 151px;
+        margin-right: 12px;
+        margin-top: 10px;
+        border: 2px solid;
+        display: flex;            
+        justify-content: center;            
+        align-items: center;
+    }
+.divorta
+    {
+        width: 800px;
+        height: 200px;
+        border: 2px solid;
+        background-color:yellow;
+        float: left;
+    }
+h1
+    {
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+    }
+.baslik
+    {
+        font-size: 40px;
+        color:darkblue;
+        font-weight: bold;
+               
+    }
+.paragraf
+{
+    font-size: 20px;
+    margin: 15px;
+    text-align: justify;
+}
+
+.divresim1
+    {
+        width: 250px;
+        float: right;
+        height: 151px;
+        
+        margin-top: 10px;
+        border: 2px solid;
+        display: flex;            
+        justify-content: center;            
+        align-items: center;
+    }
